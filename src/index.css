@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lexend", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: #F4F1FE;
+  --color-brand-100: #E6DFFB;
+  --color-brand-200: #CFC2F7;
+  --color-brand-500: #5B3FD0;
+  --color-brand-600: #4A2FB8;
+  --color-brand-700: #3B2591;
+  --color-brand-900: #1E1546;
+
+  --color-mint-50: #EEF9F7;
+  --color-mint-100: #DDF3EF;
+  --color-mint-500: #23B5A8;
+  --color-mint-700: #0B6F67;
+
+  --color-sand-100: #FDF2DE;
+  --color-sand-700: #8E4B0E;
+
+  --color-ink: #1E1B3A;
+  --color-paper: #FBFAFE;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Espacio para la barra inferior y la zona segura del iPhone */
+.pb-safe { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
+.bottom-safe { padding-bottom: env(safe-area-inset-bottom); }
+
+@media (min-width: 1024px) {
+  .pb-safe { padding-bottom: 2rem; }
+}
